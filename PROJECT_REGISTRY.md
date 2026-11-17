@@ -1,8 +1,8 @@
 # ARTEFAKT-LAB — Centrální registr verzí
 
-> Poslední kontrola: 16. 11. 2026, 06:33 Europe/Prague.
-> Rozsah: 13 repozitářů dostupných přes připojený GitHub účet; 9 obsahových a 4 prázdné. Oproti kontrole 15. 11. 2026 nebyl zjištěn nový repozitář.
-> Stav kontroly: ČÁSTEČNÁ — dne 16. 11. 2026 v 06:33 byla znovu načtena inventura všech 13 repozitářů, commit historie 9 obsahových repozitářů, vybrané Actions běhy, job kroky, artefakty, Releases, tag refs, PR a zdrojové manifesty hlavních projektů. Potvrzeny zůstávající stavy SpaceMap 0.1.1, CPU-Q 0.9.0 prerelease, TRACE 1.3-ci, MV-1 main 1.65 a OCCO 4.7.1; nebylo nalezeno nové stabilní vydání. Produkční weby a fyzické testy zůstávají NEOVĚŘENO; tag refs a některé manifesty nebyly přes konektor dostupné.
+> Poslední kontrola: 17. 11. 2026, 06:03 Europe/Prague.
+> Rozsah: 13 repozitářů dostupných přes připojený GitHub účet; 9 obsahových a 4 prázdné. Oproti kontrole 16. 11. 2026 nebyl zjištěn nový repozitář.
+> Stav kontroly: ČÁSTEČNÁ — dne 17. 11. 2026 v 06:03 byla znovu načtena inventura všech 13 repozitářů a commit historie všech 9 obsahových repozitářů; zkontrolovány aktuální Actions runs a job kroky hlavních projektů, otevřené PR, Gradle manifesty SpaceMap, CPU-Q, TRACE, MV-1 a XYQ a workflow SpaceMap. Nebyl zjištěn nový main commit v projektech mimo centrální registr od předchozí kontroly ani nové stabilní vydání. CPU-Q 0.9.0 zůstává prerelease; CPU-Q 0.10.0 má úspěšný APK build/verify, ale selhal upload a publikace byla přeskočena. SpaceMap 0.1.1, TRACE 1.3-ci, MV-1 main 1.65 a OCCO 4.7.1 zůstávají posledními doloženými verzemi. GitHub Actions artifacts endpoint a Git tag/release API pro většinu repozitářů nebyly dnes přes konektor dostupné; dosavadní hodnoty proto zůstávají zachovány a dnešní kontrola jejich dostupnosti je NEÚPLNÁ. Produkční weby a fyzické testy zůstávají NEOVĚŘENO.
 > Tento registr rozlišuje zdrojový kód, úspěšné sestavení, podepsaný artefakt, testování a skutečné produkční nasazení. Neověřený údaj se nikdy nedoplňuje odhadem.
 
 ## Pravidla evidence
@@ -1020,3 +1020,80 @@ U těchto projektů zůstávají source version, latest successful build, web ve
 - Nebude proveden deployment, release, merge PR, změna jiného repozitáře, mazání artefaktů, změna retention ani změna GitHub settings.
 - Nebyly čteny ani zapisovány secrets, hesla, tokeny nebo soukromé klíče.
 - Celkový stav auditu: **ČÁSTEČNÝ**. Nejlépe doložené jsou CI buildy SpaceMap, CPU-Q a TRACE a historický MV-1 main build. Produkční nasazení, fyzické testy, release podpisy nových aplikací a dostupnost veřejných webů zůstávají převážně NEOVĚŘENO.
+
+
+## Ranní kontrola — 17. 11. 2026, 06:03 Europe/Prague
+
+### Rozsah inventury a stav repozitářů
+
+- Připojená GitHub inventura vrátila **13 repozitářů**; souhrn dostupných metadat a předchozí evidence uvádí **9 obsahových a 4 prázdné**. Nový repozitář od kontroly 16. 11. nebyl zjištěn.
+- Byla ověřena poslední commit historie všech devíti obsahových repozitářů:
+  - `badlsyms/artefakt`: `4425e5cd3b07049919d33313e4744f11eab89a88`, 16. 11. 2026 05:37 UTC — poslední commit centrálního registru před dnešním zápisem. [Commit](https://github.com/badlsyms/artefakt/commit/4425e5cd3b07049919d33313e4744f11eab89a88)
+  - `badlsyms/artefaktlab`: `162c346399973154c93098b15d0e722ee609cf50`, 13. 11. 2026. [Commit](https://github.com/badlsyms/artefaktlab/commit/162c346399973154c93098b15d0e722ee609cf50)
+  - `badlsyms/mv1-lab`: `8fdad22371061908329cca816d36ae3e6a8adac6`, 19. 10. 2026. [Commit](https://github.com/badlsyms/mv1-lab/commit/8fdad22371061908329cca816d36ae3e6a8adac6)
+  - `badlsyms/CPU-Q`: `1c42a0bbc2d913f47783647fd7324880cfb01dcc`, 12. 11. 2026. [Commit](https://github.com/badlsyms/CPU-Q/commit/1c42a0bbc2d913f47783647fd7324880cfb01dcc)
+  - `badlsyms/Artefakt-spacemap`: `cbf288509b3c4acccc82511d35e4341401df1935`, 13. 11. 2026. [Commit](https://github.com/badlsyms/Artefakt-spacemap/commit/cbf288509b3c4acccc82511d35e4341401df1935)
+  - `badlsyms/Frekvencni_Terapie_App`: `6c9a1cccfcccc6607ed81f03fb80320bc89107c7`, 9. 9. 2025. [Commit](https://github.com/badlsyms/Frekvencni_Terapie_App/commit/6c9a1cccfcccc6607ed81f03fb80320bc89107c7)
+  - `badlsyms/occo-mv1-android-build-20260814-041816`: `5131617aec2202c159321723e550cd22b090b991`, 14. 8. 2026. [Commit](https://github.com/badlsyms/occo-mv1-android-build-20260814-041816/commit/5131617aec2202c159321723e550cd22b090b991)
+  - `badlsyms/occo-studio-v460-build-20260814-115954`: `6463ecf1d84fb72760b46266ef021d5824e775ba`, 14. 8. 2026. [Commit](https://github.com/badlsyms/occo-studio-v460-build-20260814-115954/commit/6463ecf1d84fb72760b46266ef021d5824e775ba)
+  - `badlsyms/occo-studio-v471-signed-20260814-235417`: `2ab626ff1e2b3d00f2e2d9a93e733fb5ea3e50e9`, 14. 8. 2026. [Commit](https://github.com/badlsyms/occo-studio-v471-signed-20260814-235417/commit/2ab626ff1e2b3d00f2e2d9a93e733fb5ea3e50e9)
+- Čtyři prázdné repozitáře zůstávají bez zdrojových souborů; nevytvářím z nich projektové verze.
+
+### Aktuální manifesty a buildy
+
+| Projekt | Source version / manifest | Nejnovější relevantní Actions | Distribuční stav |
+|---|---|---|---|
+| MV-1 Studio Pro | main Gradle 1.65 / code 165 / `cz.artefaktlab.mv1lab`; manifest SHA `3dcc4cd2048833f4ae51c4ebe03d4d44e47a3c2d`. [Gradle](https://github.com/badlsyms/mv1-lab/blob/main/android-project/app/build.gradle) | main run 39200811788, 19. 10., success; preview 1.83 run 42579989486, 9. 11., failure při uploadu. [main](https://github.com/badlsyms/mv1-lab/actions/runs/39200811788) · [preview](https://github.com/badlsyms/mv1-lab/actions/runs/42579989486) | main unsigned APK 1.65; AAB NEOVĚŘENO. 1.83 build/test kroky prošly, ale upload artefaktu selhal; není vydán. |
+| XYQ Android | main Gradle 0.14.0 / code 17; release ID `cz.artefakt.xyq`, preview ID `cz.artefakt.xyq.preview`. Manifest SHA `6698983c74e25ab40d26f79f8efab5f2d62384b1`. [Gradle](https://github.com/badlsyms/mv1-lab/blob/main/suite/xyq/android/app/build.gradle) | main run 39200811788, 19. 10.; preview env flag `XYQ_PREVIEW_BUILD=1` přepíná package ID na preview | Main CI APK je unsigned preview; AAB a produkční balíček NEOVĚŘENO. Web manifest 0.10.0 je historicky doložen; dnešní recheck manifestu nebyl proveden. |
+| Artefakt-spacemap | 0.1.1 / code 2 / `cz.artefaktlab.spacemap`; manifest SHA `bea8f16e001ee6d5018cee330312d304f901d088`. [Gradle](https://github.com/badlsyms/Artefakt-spacemap/blob/main/app/build.gradle.kts) | run 43384108047, 13. 11., main push, success. [Run](https://github.com/badlsyms/Artefakt-spacemap/actions/runs/43384108047) | Workflow sestaví debug APK a unsigned release AAB; upload artefaktu v daném běhu success. Test task ani release signing nejsou ve workflow. Aktuální dostupnost uloženého artefaktu dnes NEOVĚŘENO, protože endpoint artefaktů nebyl dostupný. |
+| CPU-Q | 0.9.0 / code 9 / `cz.artefaktlab.cpuq`; Gradle manifest SHA `a973889d96ce2f6d3baffe3ef8dcb3f1378c1174`. [Gradle](https://github.com/badlsyms/CPU-Q/blob/main/android/app/build.gradle.kts) | main run 43177535933, 12. 11., success; branch `cpuq-0.10.0` run 43196309894, failure. [0.9.0](https://github.com/badlsyms/CPU-Q/actions/runs/43177535933) · [0.10.0](https://github.com/badlsyms/CPU-Q/actions/runs/43196309894) | 0.9.0 debug APK je v GitHub prerelease; release v0.9.0 je výslovně prerelease. AAB NEOVĚŘENO. 0.10.0 APK build + verify prošly, upload selhal a publish byl skipped. |
+| TRACE | 1.3-ci / code 13 / `cz.artefaktlab.trace`; manifest SHA `ea2dd498b3ac4fae9ff3cfd5c45cbbd552091ce3`. [Gradle](https://github.com/badlsyms/artefaktlab/blob/main/TRACE/app/build.gradle) | run 43233802088, 12. 11., vývojová větev, success. [Run](https://github.com/badlsyms/artefaktlab/actions/runs/43233802088) | Signed-debug APK a ověření podpisu; certifikát SHA-256, AAB, fyzický test a produkce NEOVĚŘENO. PR #2 je draft. |
+| Frekvenční Terapie | Electron 1.0.0 / Capacitor 1.0.0; web manifest bez číselné verze | run 41227310293, 31. 10., PR branch, success. [Run](https://github.com/badlsyms/Frekvencni_Terapie_App/actions/runs/41227310293) | Web checks na PR větvi; APK/AAB, produkční web version a fyzický Android test NEOVĚŘENO. |
+| OCCO Studio 4.7.1 | Source snapshot z 14. 8. 2026; versionName 4.7.1 / code 471 / `cz.occo.mv1` dle dříve ověřeného Gradle manifestu | run 31844439451, 14. 8., success. [Run](https://github.com/badlsyms/occo-studio-v471-signed-20260814-235417/actions/runs/31844439451) | Historicky doložený podepsaný release APK a certifikát; AAB, fyzický test a skutečné produkční instalace NEOVĚŘENO. Aktuální workflow artifact listing dnes NEOVĚŘENO. |
+| MASTER LAB | 3.0.0 je pouze název debug artefaktu; main source version NEOVĚŘENO | run 42211163271, 6. 11., success na `masterlab-android-v2-1-build`. [Run](https://github.com/badlsyms/artefaktlab/actions/runs/42211163271) | Signed-debug artefakt na ne-main větvi; produkční podpis, AAB, fyzický test a nasazení NEOVĚŘENO. |
+| Můj Nucleus | package.json 2.2.0; deployment skript stále obsahuje text „Deploying Nucleus 2.0“. | Aktuální Cloud Build/Run běh dnes NEOVĚŘENO | Běžící Cloud Run revision, produkční URL a health-check NEOVĚŘENO. |
+
+### Detailní ověření Actions kroků
+
+- **SpaceMap 43384108047:** job `android` skončil success 13. 11. 2026. Kroky `Build debug APK and release AAB` a `upload-artifact@v4` oba success. Workflow SHA `d7dba8cc2aeefb4d414503a246f7368ea188f42a`. [Workflow](https://github.com/badlsyms/Artefakt-spacemap/blob/main/.github/workflows/android.yml). Workflow neobsahuje automatické testy ani release signing.
+- **CPU-Q 43177535933:** build debug APK, `Verify and stage APK` a `Publish APK` success. README však stále tvrdí „Nebyl proveden Android Gradle build ani fyzický instalační test“. První část je v přímém rozporu s CI; fyzický test zůstává NEOVĚŘENO. [README](https://github.com/badlsyms/CPU-Q/blob/main/README.md) · [Run](https://github.com/badlsyms/CPU-Q/actions/runs/43177535933).
+- **CPU-Q 43196309894:** `Build debug APK` a `Verify and stage APK` success; `upload-artifact@v4` failure; `Publish APK` skipped. Přesná příčina uploadu nebyla v dostupných job datech určena; nelze automaticky tvrdit, že jde o storage quota jako u MV-1.
+- **TRACE 43233802088:** `Build signed debug APK`, `Verify APK signature` a `upload-artifact@v4` success. Jde o debug podpis a vývojovou větev, ne o produkční release.
+- **MV-1 preview 42579989486:** `Verify source release`, `Unit tests`, `Browser workstation tests`, `Build APKs`, `Android startup and mixer tests` a `SHA256` success; `upload-artifact@v4` failure. Emulator test není fyzický test na zařízení.
+- **Update Center:** poslední zjištěné validace PR #1 proběhly 6. 11. 2026 na `feature/update-center-v1`; run 42210773201 success, ale jde o PR validaci, ne produkční deployment. [Run](https://github.com/badlsyms/artefakt/actions/runs/42210773201) · [PR #1](https://github.com/badlsyms/artefakt/pull/1).
+
+### Otevřené PR — rozpracované, nikoli vydané
+
+- `badlsyms/artefakt`: PR #1 Update Center, #3 Artefakt Core, #4 Node 01 v0.1, #5 Node 01 v0.3, #7 Node 01 v0.4 a #8 Node 01 v0.5 jsou stále otevřené drafty. [Open PRs](https://github.com/badlsyms/artefakt/pulls).
+- `badlsyms/mv1-lab`: PR #4 MV-1 1.83, #6 XYQ Next consolidation, #7 MV-1 Pro 1.72, #8 a #9 XYQ QR widgets a #10 XYQ updater pilot jsou drafty. PR #5 (XYQ account/offline) a #2 (MV1 1.70 Pro) jsou otevřené, nikoli draft, ale nejsou sloučené do main. [Open PRs](https://github.com/badlsyms/mv1-lab/pulls).
+- `badlsyms/artefaktlab`: PR #2 TRACE typography zůstává draft; PR #1 Nucleus privacy/mobile theme je otevřený, nikoli draft. [Open PRs](https://github.com/badlsyms/artefaktlab/pulls).
+- Název, číslo verze ani úspěšné CI na PR větvi nejsou důkazem vydání.
+
+### Tagy, Releases a artefakty — omezení dnešního ověření
+
+- CPU-Q GitHub Release page potvrzuje pouze `v0.9.0`, pojmenovaný „CPU-Q 0.9.0“, s `prerelease=true`, `draft=false`, publikovaný 12. 11. 2026 07:46 UTC; obsahuje asset `CPU-Q-0.9.0-debug.apk`. [Release](https://github.com/badlsyms/CPU-Q/releases/tag/v0.9.0).
+- Tag/release API pro ostatní repozitáře a kompletní tag refs nebyly dnes přes konektor dostupné. Zachovávají se předchozí ověřené hodnoty; nové tagy ani stabilní release nelze potvrdit.
+- GitHub Actions artifacts API endpoint pro SpaceMap, CPU-Q, TRACE, MV-1 a OCCO byl v tomto běhu odmítnut jako nepodporovaný endpoint konektoru. Dříve uložené informace o expiraci/dostupnosti artefaktů se proto nemažou ani nepřepisují; **aktuální dostupnost artefaktů k 17. 11. je NEOVĚŘENO**.
+- SHA-256 APK a SHA-256 podpisových certifikátů se nesmějí zaměňovat s SHA-256 ZIP archivu workflow artefaktu. Dnešní dostupné zdroje neposkytly nové ověřené certifikátové fingerprinty.
+
+### Produkční weby, fyzické testy a veřejná distribuce
+
+- Dne 17. 11. 2026 byly znovu otevřeny [artefakt-lab.wz.cz](https://artefakt-lab.wz.cz/), [projekty](https://artefakt-lab.wz.cz/projects) a [veřejný katalog](https://artefakt-lab.wz.cz/updates/v1/catalog.json). Ověřovací webový přístup všechny tři URL označil jako nedostupné přes tento nástroj. To **není důkaz výpadku serveru**. HTTP/TLS stav, web version, nasazený commit a obsah katalogu zůstávají NEOVĚŘENO.
+- Fyzické testy na skutečných Android zařízeních nejsou doloženy pro SpaceMap, CPU-Q, TRACE, MV-1, XYQ ani OCCO. Emulator/CI test se nesmí vykazovat jako fyzický test.
+- Produkční Play Store listing, instalace u uživatelů a aktivní automatické aktualizace nejsou doloženy pro žádný z hlavních projektů v tomto běhu.
+
+### Projekty, které zůstávají neověřené
+
+Zůstávají NEOVĚŘENO: 0L8, PSYCHON 2, PSYCHON 3, FOR+BEZ, ASHfall, CAMERA HUNT AR (samotný herní zdroj a vydání; k dispozici je pouze integrační checklist), sWEEDS, MAJTELAB, ARTEFAKT AGENT, OCB Device Manager, OCB EventOps, 4UD10, ASV BODECH, SCAFFXGRAM, RXTX, SPEQTR/HALO, IN MASTER-SAVE, WHIQ, Legorider, Music 2073, SLYPH LAB, REIN/TENT, 4BO Replay, SIGNAL BELOW, TROL8 Synthlab, EventLog, FIQ, OCCO + OpenDAW, ROK Včas, Triton Taktile Editor V1/V2 a QIP. `Artefakt-spacelab` zůstává prázdný repozitář.
+
+U těchto projektů jsou source version, latest successful build, web version, APK/AAB version a versionCode, podpisový certifikát SHA-256, automatické testy, fyzické testy a skutečná produkční verze NEOVĚŘENO, pokud již dřívější audit neobsahuje konkrétní dílčí historický důkaz.
+
+### Rozhodnutí tohoto běhu
+
+- Nebylo nalezeno nové stabilní vydání ani nový produkční deployment.
+- Potvrzeno: SpaceMap main 0.1.1 build, CPU-Q 0.9.0 prerelease a selhání uploadu 0.10.0, TRACE 1.3-ci debug build, MV-1 main 1.65 a neúspěšný upload preview 1.83; ostatní ověřené main commity se od posledního auditu nezměnily.
+- Dnešní kontrola tagů, Releases a dostupnosti Actions artefaktů je částečně neúplná kvůli nepodporovaným endpointům. Předchozí hodnoty byly zachovány; nic nebylo odhadnuto.
+- Do GitHubu se zapisuje výhradně tento soubor `badlsyms/artefakt/PROJECT_REGISTRY.md`.
+- Nebude proveden deployment, release, merge PR, změna jiného repozitáře, mazání artefaktů, změna retention ani změna GitHub settings.
+- Nebyly čteny ani zapisovány secrets, hesla, tokeny nebo soukromé klíče.
+- Celkový stav auditu: **ČÁSTEČNÝ**. Zdrojové manifesty a CI kroky jsou doloženy pro hlavní Android projekty, ale produkční weby, fyzické testy, aktuální dostupnost artefaktů a úplná enumerace tagů zůstávají NEOVĚŘENO.
